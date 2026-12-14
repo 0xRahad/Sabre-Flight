@@ -1,0 +1,11 @@
+import { Module } from '@nestjs/common';
+import { SabreModule } from '../sabre/sabre.module.js';
+import { FlightsController } from './flights.controller.js';
+import { FlightsService } from './flights.service.js';
+
+@Module({
+  imports: [SabreModule],
+  controllers: [FlightsController],
+  providers: [FlightsService],
+})
+export class FlightsModule {}
